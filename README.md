@@ -28,8 +28,8 @@ The executable will be in `dist\MarkItDownGUI.exe`.
 ## Notes
 
 - This app uses the `markitdown` Python package directly.
-- For optional file formats, install the matching MarkItDown extras.
-- For PDF support, install `markitdown[pdf]` or `markitdown[all]`.
+- The default install includes PDF, Word (`.docx`), and PowerPoint (`.pptx`) support.
+- For broader format coverage, install `markitdown[all]`.
 
 ## Credit
 
