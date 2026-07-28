@@ -9,6 +9,10 @@ A local desktop GUI for [Microsoft MarkItDown](https://github.com/microsoft/mark
 - Optional MarkItDown plugin and Azure endpoint settings
 - Preview and save the generated `.md`
 
+## Why This Matters
+
+MarkItDown is useful because it turns messy files into clean Markdown that LLMs and search tools can use directly. This GUI matters because it lowers the friction of that workflow: instead of learning commands or scripting a pipeline, you can drag in files, convert them locally, and save the output in a few clicks. That makes it practical for everyday document cleanup, note taking, indexing, and AI workflows.
+
 ## Run
 
 ```bash
