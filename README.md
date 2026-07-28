@@ -30,3 +30,8 @@ The executable will be in `dist\MarkItDownGUI.exe`.
 - This app uses the `markitdown` Python package directly.
 - For optional file formats, install the matching MarkItDown extras.
 - For PDF support, install `markitdown[pdf]` or `markitdown[all]`.
+
+## Credit
+
+Built on top of [Microsoft MarkItDown](https://github.com/microsoft/markitdown),
+the original open-source project for converting files to Markdown.
