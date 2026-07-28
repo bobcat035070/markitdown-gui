@@ -20,10 +20,12 @@ python app.py
 
 ```bash
 python -m pip install -U pyinstaller
-pyinstaller --onefile --windowed --name MarkItDownGUI app.py
+python -m PyInstaller --onefile --windowed --name MarkItDownGUI app.py
 ```
 
 The executable will be in `dist\MarkItDownGUI.exe`.
+
+If you prefer, run `build.bat` instead of typing the command manually.
 
 ## Notes
 
