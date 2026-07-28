@@ -9,7 +9,7 @@ description = "Local GUI for Microsoft MarkItDown"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
-  "markitdown[docx,pptx,pdf]",
+  "markitdown[docx,pptx,pdf,xlsx]",
 ]
 
 [project.optional-dependencies]

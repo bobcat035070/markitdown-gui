@@ -155,7 +155,7 @@ class MarkItDownGUI(tk.Tk):
 
         self.note = ttk.Label(
             footer,
-            text="Tip: install MarkItDown with the extras you need, for example markitdown[pdf].",
+            text="Tip: Word, PowerPoint, Excel, PDF, and plain text are supported; install markitdown[all] for the broadest coverage.",
         )
         self.note.grid(row=0, column=0, sticky="w")
 

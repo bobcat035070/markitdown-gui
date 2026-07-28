@@ -5,7 +5,7 @@ A local desktop GUI for [Microsoft MarkItDown](https://github.com/microsoft/mark
 ## Features
 
 - Upload one or more files
-- Convert to Markdown locally
+- Convert Word, PowerPoint, Excel, PDF, and text files locally
 - Optional MarkItDown plugin and Azure endpoint settings
 - Preview and save the generated `.md`
 
@@ -28,7 +28,8 @@ The executable will be in `dist\MarkItDownGUI.exe`.
 ## Notes
 
 - This app uses the `markitdown` Python package directly.
-- The default install includes PDF, Word (`.docx`), and PowerPoint (`.pptx`) support.
+- The default install includes PDF, Word (`.docx`), PowerPoint (`.pptx`), and Excel (`.xlsx`) support.
+- Plain text files (`.txt`) work without extra dependencies.
 - For broader format coverage, install `markitdown[all]`.
 
 ## Credit
