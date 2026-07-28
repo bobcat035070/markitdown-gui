@@ -1,0 +1,32 @@
+# MarkItDown GUI
+
+A local desktop GUI for [Microsoft MarkItDown](https://github.com/microsoft/markitdown).
+
+## Features
+
+- Upload one or more files
+- Convert to Markdown locally
+- Optional MarkItDown plugin and Azure endpoint settings
+- Preview and save the generated `.md`
+
+## Run
+
+```bash
+pip install -e .
+python app.py
+```
+
+## Build EXE
+
+```bash
+python -m pip install -U pyinstaller
+pyinstaller --onefile --windowed --name MarkItDownGUI app.py
+```
+
+The executable will be in `dist\MarkItDownGUI.exe`.
+
+## Notes
+
+- This app uses the `markitdown` Python package directly.
+- For optional file formats, install the matching MarkItDown extras.
+- For PDF support, install `markitdown[pdf]` or `markitdown[all]`.

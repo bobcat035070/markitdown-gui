@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "markitdown-gui"
+version = "0.1.0"
+description = "Local GUI for Microsoft MarkItDown"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "markitdown",
+]
+
+[project.optional-dependencies]
+dev = ["pyinstaller", "ruff"]
+
+[tool.setuptools]
+py-modules = ["app"]
